@@ -17,7 +17,7 @@
   // (Ojo: fraccionar solo evita que un buscador de texto lea la URL completa;
   //  no es seguridad. Quien abra este archivo o mire la red la verá igual.)
    var LINKS = {
-    priv: ['https://', 'openinapp', '.link/08z97'],
+    priv: ['https://', 'openinapp', '.link/820xy'],
     instagram: 'https://www.instagram.com/bella.hwife/',
     tiktok:    'https://www.tiktok.com/',
   };
